@@ -1,0 +1,8 @@
+openai>=1.12.0
+gradio>=4.18.0
+pymupdf>=1.23.0
+chromadb>=0.4.22
+arxiv>=2.1.0
+duckduckgo-search>=5.0.0
+sqlalchemy>=2.0.25
+pandas>=2.0.0
